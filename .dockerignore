@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+.DS_Store
+*.pem
+*.log
+firebase.json
+firestore.rules
+vercel.json
+ecosystem.config.cjs
+walkthrough.md
+task.md
+production_roadmap.md
+implementation_plan.md
+.gemini

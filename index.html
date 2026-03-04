@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kemet AI — مدير الذكاء الاصطناعي لعملك</title>
+    <meta name="description" content="Kemet AI — منصة SaaS لربط بوت ذكاء اصطناعي بواتساب والرد التلقائي على عملائك عبر Gemini و OpenAI و Claude." />
+    <meta name="theme-color" content="#10B981" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏛️</text></svg>" />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Kemet AI — مدير الذكاء الاصطناعي لعملك" />
+    <meta property="og:description" content="بوت واتساب ذكي يرد على عملائك باستخدام أقوى نماذج الذكاء الاصطناعي." />
+    <meta property="og:type" content="website" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+
+    <!-- Facebook SDK for Embedded Signup -->
+    <script>
+      window.fbAsyncInit = function () {
+        FB.init({
+          appId: '%VITE_META_APP_ID%', // Replace with your Meta App ID
+          cookie: true,
+          xfbml: true,
+          version: 'v21.0',
+        });
+      };
+    </script>
+    <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js"></script>
+  </body>
+</html>
